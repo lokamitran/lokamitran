@@ -34,7 +34,7 @@
   <tr>
     <td width="65%" valign="center">
 
-- 🎓 I'm **Lokamitran S**, a Computer Science student.
+- 🎓 I'm **Lokamitran S**, a Software Systems student.
 - 💻 Passionate about software development and technology.
 - 🌱 Currently exploring **Full Stack Development, DSA & AI**.
 - 🧠 Interested in problem-solving and building practical projects.

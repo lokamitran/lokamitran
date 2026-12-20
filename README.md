@@ -75,27 +75,13 @@
 <!--                    TECH STACK                     -->
 <!-- ================================================= -->
 
+
 <h2 align="center">🛠️ Tech Stack & Tools</h2>
 
-<h4 align="center">Programming Languages</h4>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,mysql,git,github,vscode&theme=dark" />
 </p>
 
-<h4 align="center">Frameworks & Development</h4>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,androidstudio&theme=dark" alt="Frameworks"/>
-</p>
-
-<h4 align="center">Databases & Tools</h4>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,postman&theme=dark" alt="Databases and Tools"/>
-</p>
-
-<br/>
 
 <!-- ================================================= -->
 <!--                  GITHUB STATISTICS                -->

@@ -1,5 +1,7 @@
 
-<!-- ==================== HEADER BANNER ==================== -->
+<!-- ================================================= -->
+<!--                  PROFILE BANNER                   -->
+<!-- ================================================= -->
 
 <p align="center">
   <picture>
@@ -9,12 +11,14 @@
   </picture>
 </p>
 
-<!-- ==================== INTRODUCTION ==================== -->
+<!-- ================================================= -->
+<!--                   INTRODUCTION                    -->
+<!-- ================================================= -->
 
 <h1 align="center">Hey there, I'm Lokamitran S 👋</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=650&lines=Software+Systems+Student;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Always+Learning+Something+New!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=650&lines=Software+Systems+Student;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Always+Learning+Something+New!" alt="Typing Animation"/>
 </h3>
 
 <p align="center">
@@ -29,7 +33,9 @@
 
 <br/>
 
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ================================================= -->
+<!--                     ABOUT ME                      -->
+<!-- ================================================= -->
 
 <h2 align="center">🚀 About Me</h2>
 
@@ -56,6 +62,7 @@
 **"Code. Learn. Build. Repeat."**
 
 </td>
+
 <td width="35%" align="center" valign="middle">
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding"/>
 </td>
@@ -64,7 +71,9 @@
 
 <br/>
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ================================================= -->
+<!--                    TECH STACK                     -->
+<!-- ================================================= -->
 
 <h2 align="center">🛠️ Tech Stack & Tools</h2>
 
@@ -88,13 +97,15 @@
 
 <br/>
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ================================================= -->
+<!--                  GITHUB STATISTICS                -->
+<!-- ================================================= -->
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
   <a href="https://github.com/lokamitran">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lokamitran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=42A5F5&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lokamitran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=42A5F5&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics"/>
   </a>
   <a href="https://github.com/lokamitran">
     <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokamitran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2196F3&text_color=C9D1D9" alt="Top Languages"/>
@@ -103,7 +114,9 @@
 
 <br/>
 
-<!-- ==================== STREAK STATS ==================== -->
+<!-- ================================================= -->
+<!--                  CONTRIBUTION STREAK              -->
+<!-- ================================================= -->
 
 <h2 align="center">🔥 Contribution Streak</h2>
 
@@ -113,8 +126,9 @@
 
 <br/>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
+<!-- ================================================= -->
+<!--                CONTRIBUTION ACTIVITY              -->
+<!-- ================================================= -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
@@ -124,8 +138,11 @@
   </a>
 </p>
 
+<br/>
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ================================================= -->
+<!--                 CONTRIBUTION SNAKE                -->
+<!-- ================================================= -->
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
@@ -133,16 +150,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lokamitran/lokamitran/output/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lokamitran/lokamitran/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/lokamitran/lokamitran/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+    <img src="https://raw.githubusercontent.com/lokamitran/lokamitran/output/github-contribution-grid-snake.svg" width="95%" alt="GitHub Contribution Snake"/>
   </picture>
 </p>
 
 <!--
-SNAKE GITHUB ACTION
+=====================================================
+CONTRIBUTION SNAKE - GITHUB ACTION SETUP
+=====================================================
 
-Create: .github/workflows/snake.yml
+Create this file:
+.github/workflows/snake.yml
 
-Paste:
+Paste the following:
 
 name: Generate Contribution Snake
 
@@ -157,11 +177,12 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
       - name: Generate Snake
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: lokamitran
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
@@ -174,12 +195,21 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-Run the workflow manually through GitHub Actions.
+After committing:
+1. Open repository Actions.
+2. Select Generate Contribution Snake.
+3. Click Run workflow.
+4. Wait for successful completion.
+5. Check that the output branch exists.
+
+=====================================================
 -->
 
 <br/>
 
-<!-- ==================== CONNECT ==================== -->
+<!-- ================================================= -->
+<!--                    CONNECT                        -->
+<!-- ================================================= -->
 
 <h2 align="center">🌐 Let's Connect</h2>
 
@@ -187,9 +217,11 @@ Run the workflow manually through GitHub Actions.
   <a href="https://www.linkedin.com/in/lokamitran-s-161880419/">
     <img src="https://img.shields.io/badge/LinkedIn-Lokamitran%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+
   <a href="https://www.instagram.com/loki.oo7/">
     <img src="https://img.shields.io/badge/Instagram-loki.oo7-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
+
   <a href="https://github.com/lokamitran">
     <img src="https://img.shields.io/badge/GitHub-lokamitran-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
@@ -197,7 +229,9 @@ Run the workflow manually through GitHub Actions.
 
 <br/>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ================================================= -->
+<!--                      FOOTER                       -->
+<!-- ================================================= -->
 
 <h3 align="center">💙 Thanks for visiting my profile!</h3>
 

@@ -37,26 +37,16 @@
 <!--                     ABOUT ME                      -->
 <!-- ================================================= -->
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
-<table>
-  <tr>
-    <td>
-      🎓 I'm Lokamitran S, a 2nd year MSc Software Systems student at PSG College of Technology.
-
-      💻 Passionate about software development and technology.
-
-      🌱 Currently exploring programming, DSA and software development.
-
-      🧠 Interested in problem-solving and building practical projects.
-
-      🎯 Focused on improving my programming and development skills.
-
-      ⚡ Always curious to learn and experiment with new technologies.
-
-  </tr>
-</table>
-
+<p align="center">
+  I'm <b>Lokamitran S</b>, a second-year MSc Software Systems student at
+  <b>PSG College of Technology</b>.
+  <br/><br/>
+  Interested in software development, problem-solving and building practical projects.
+  <br/>
+  Constantly learning and improving my programming skills.
+</p>
 
 <!-- ================================================= -->
 <!--                    TECH STACK                     -->

@@ -115,13 +115,15 @@
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
+
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lokamitran&bg_color=0D1117&color=42A5F5&line=2196F3&point=FFFFFF&area=true&area_color=1565C0&hide_border=true" alt="Contribution Activity Graph"/>
+  <a href="https://github.com/lokamitran">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=lokamitran&bg_color=0D1117&color=42A5F5&line=2196F3&point=FFFFFF&area=true&hide_border=true&custom_title=Lokamitran's%20Contribution%20Graph" width="95%" alt="Contribution Activity Graph"/>
+  </a>
 </p>
 
-<br/>
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 

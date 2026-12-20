@@ -120,11 +120,10 @@
 
 <p align="center">
   <a href="https://github.com/lokamitran">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=lokamitran&bg_color=0D1117&color=42A5F5&line=2196F3&point=FFFFFF&area=true&hide_border=true&custom_title=Lokamitran's%20Contribution%20Graph" width="95%" alt="Contribution Activity Graph"/>
+    <img src="https://github-act-graph.rodriaum.com/graph?username=lokamitran&bg_color=0D1117&color=42A5F5&line=2196F3&point=FFFFFF&area=true&hide_border=true&custom_title=Lokamitran%27s%20Contribution%20Graph" width="95%" alt="Lokamitran's GitHub Contribution Graph"/>
   </a>
 </p>
 
-<br/>
 
 <!-- ================================================= -->
 <!--                 CONTRIBUTION SNAKE                -->
